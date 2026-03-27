@@ -1,0 +1,182 @@
+/* ======== ESTILOS GERAIS ======== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-image:
+        linear-gradient(135deg, rgba(92, 64, 51, 0.7), rgba(36, 28, 21, 0.8)),
+        url('../assets/images/fundo-biblia.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app {
+    background-color: rgba(255, 248, 240, 0.08);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 550px;
+    width: 100%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #fff4d6;
+}
+
+/* ======== QUIZ ======== */
+
+.quiz-container {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.quiz-title {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.question-count {
+    font-size: 0.9rem;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+.quiz-question p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.option {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.option:hover {
+    background-color: #8b6b3f;
+    color: #fff;
+}
+
+.next-button,
+.restart-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #b8893d;
+    color: white;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.next-button:hover,
+.restart-button:hover {
+    background-color: #4CAF50;
+}
+
+.hidden {
+    display: none;
+}
+
+.correct {
+    background-color: #4CAF50 !important;
+    color: white;
+}
+
+.incorrect {
+    background-color: #F44336 !important;
+    color: white;
+}
+
+.result {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* ======= TELA INICIAL ======= */
+
+.start-container {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.start-button {
+    background-color: #c29148;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-button:hover {
+    background-color: #4CAF50;
+}
+
+.cupon-text {
+    font-size: 24px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #fff4d6;
+}
+
+@media (max-width: 600px) {
+    .app {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .quiz-title {
+        font-size: 1rem;
+    }
+
+    .option,
+    .next-button,
+    .restart-button,
+    .start-button {
+        font-size: 0.95rem;
+        padding: 10px 14px;
+    }
+}
