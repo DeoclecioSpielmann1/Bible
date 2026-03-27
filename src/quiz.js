@@ -20,7 +20,7 @@ function startQuiz() {
 function mostrarPergunta() {
     const perguntaAtual = perguntas[indicePerguntaAtual];
 
-    document.getElementById("quizTitle").textContent = "Teste Bíblico";
+    document.getElementById("quizTitle").textContent = "Conhecimentos Bíblicos";
     document.getElementById("questionCount").textContent =
         `Pergunta ${indicePerguntaAtual + 1} de ${perguntas.length}`;
     document.getElementById("questionText").textContent = perguntaAtual.pergunta;
@@ -96,7 +96,7 @@ function mostrarResultado() {
     } else if (pontuacao >= 4) {
         txtCupom.textContent = "📖 Bom trabalho! Continue estudando a Palavra!";
     } else {
-        txtCupom.textContent = "🙏 Não desista! Continue aprendendo mais sobre a Bíblia.";
+        txtCupom.textContent = "🙏 Continue firme! A Palavra de Deus sempre ensina mais.";
     }
 
     document.getElementById("restartButton").classList.remove("hidden");

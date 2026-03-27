@@ -9,8 +9,8 @@
 
 body {
     background-image:
-        linear-gradient(135deg, rgba(92, 64, 51, 0.7), rgba(36, 28, 21, 0.8)),
-        url('../assets/images/fundo-biblia.jpg');
+        linear-gradient(135deg, rgba(43, 45, 68, 0.55), rgba(167, 138, 73, 0.45)),
+        url('../fundo-biblioteca.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -22,12 +22,12 @@ body {
 }
 
 .app {
-    background-color: rgba(255, 248, 240, 0.08);
+    background-color: #fcf9f910;
     border-radius: 20px;
     padding: 30px;
-    max-width: 550px;
+    max-width: 500px;
     width: 100%;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 20px rgba(29, 28, 28, 0.25);
     backdrop-filter: blur(10px);
     color: #ffffff;
 }
@@ -36,13 +36,13 @@ h1 {
     text-align: center;
     font-size: 2rem;
     margin-bottom: 20px;
-    color: #fff4d6;
+    color: #ffffff;
 }
 
-/* ======== QUIZ ======== */
+/* ======== CONTEÚDO DO QUIZ ======== */
 
 .quiz-container {
-    background-color: rgba(255, 255, 255, 0.08);
+    background-color: #c99a9a20;
     border-radius: 15px;
     padding: 20px;
 }
@@ -72,7 +72,7 @@ h1 {
 }
 
 .option {
-    background-color: rgba(255, 255, 255, 0.12);
+    background-color: #0704042a;
     color: #fff;
     border: none;
     padding: 12px 18px;
@@ -83,7 +83,7 @@ h1 {
 }
 
 .option:hover {
-    background-color: #8b6b3f;
+    background-color: #71722a;
     color: #fff;
 }
 
@@ -92,7 +92,7 @@ h1 {
     width: 100%;
     padding: 12px;
     border: none;
-    background-color: #b8893d;
+    background-color: #ad8650;
     color: white;
     font-size: 1rem;
     border-radius: 10px;
@@ -103,7 +103,7 @@ h1 {
 
 .next-button:hover,
 .restart-button:hover {
-    background-color: #4CAF50;
+    background-color: #3da324;
 }
 
 .hidden {
@@ -147,15 +147,17 @@ h1 {
 }
 
 .start-button:hover {
-    background-color: #4CAF50;
+    background-color: #3da324;
 }
+
+/* ======= Mensagem Final ======= */
 
 .cupon-text {
     font-size: 24px;
     text-align: center;
     font-weight: bold;
     margin-top: 20px;
-    color: #fff4d6;
+    color: #fff;
 }
 
 @media (max-width: 600px) {
